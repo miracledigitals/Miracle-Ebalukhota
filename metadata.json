@@ -1,0 +1,5 @@
+{
+  "name": "File Conversion",
+  "description": "A powerful application to convert documents to and from PDF format, enhanced with Gemini AI for content analysis, summarization, complex query handling with thinking mode, and AI image generation.",
+  "requestFramePermissions": []
+}
